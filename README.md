@@ -4,6 +4,14 @@ Keeps fish-farm tanks oxygenated: reads dissolved oxygen and temperature over Mo
 
 Graduation project, Computer Engineering, UTFPR (Brazil), 2025. Working prototype: the sensor is simulated and LEDs stand in for the aerators.
 
+![Prototype running: Raspberry Pi with radio, laptop simulating the sensor, STM32 circuit with relays, and the control panel on a phone](images/setup.jpg)
+
+*Left to right: Raspberry Pi with its radio, control panel shown on a phone, laptop running the sensor simulator, and the STM32 circuit. Three of the four aerators are on, matching the panel.*
+
+<img src="images/circuit.jpg" width="560" alt="STM32 Black Pill, nRF24L01+ radio, RS-485 adapter, four relays and four lit LEDs on breadboards">
+
+*STM32 circuit with all four aerators on.*
+
 ## How it works
 
 ```mermaid
